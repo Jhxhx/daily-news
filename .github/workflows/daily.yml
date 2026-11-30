@@ -16,6 +16,9 @@ jobs:
     steps:
       - name: 取仓库文件
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 2
 
       - name: 准备 Python
         uses: actions/setup-python@v5
@@ -34,5 +37,6 @@ jobs:
             echo "内容无变化，跳过提交"
           else
             git commit -m "每日资讯 $(date -u +%F)"
-            git push
+            git pull --rebase origin main || true
+            git push origin HEAD:main
           fi
