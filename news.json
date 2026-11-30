@@ -1,0 +1,699 @@
+{
+  "_meta": {
+    "generatedAt": "2026-11-30 11:02:41",
+    "timezone": "Asia/Shanghai",
+    "sources": [
+      "BBC中文",
+      "BBC世界",
+      "纽约时报世界",
+      "卫报世界",
+      "半岛电视台",
+      "法国24"
+    ],
+    "fetched": 157,
+    "linkChecked": 60,
+    "included": 60,
+    "note": "原链不可访问的条目已剔除；标题与摘要原文照录，未改写。"
+  },
+  "news": [
+    {
+      "id": "f89323c4acd",
+      "cat": "科技",
+      "t": "Ex-Philippine leader Duterte goes on trial for crimes against humanity",
+      "s": "In this week's Asia View, France 24's Jan Camezind Broomby and Kethevane Gorjestani take a look at the trial of former Philippine leader Rodrigo Duterte which b",
+      "tags": [
+        "AI"
+      ],
+      "url": "https://www.france24.com/en/video/20261130-ex-philippine-leader-duterte-goes-on-trial-for-crimes-against-humanity",
+      "chk": "原链可访问 · HEAD 200 · 来源 法国24 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f91486920b4",
+      "cat": "科技",
+      "t": "Human traffickers increasingly target girls online, UN report finds",
+      "s": "Criminal networks and human traffickers are increasingly using social media, messaging apps and other digital platforms to recruit girls to be trafficked for se",
+      "tags": [
+        "technology"
+      ],
+      "url": "https://www.france24.com/en/europe/20261130-human-traffickers-increasingly-target-girls-online-un-report-finds",
+      "chk": "原链可访问 · HEAD 200 · 来源 法国24 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f2e3e5f9ed1",
+      "cat": "国际政治",
+      "t": "Sánchez resigns as leader of Spain’s Socialist party after election defeat – Europe live",
+      "s": "Conservative People’s party led by Alberto Núñez Feijóo will likely enter in coalition with anti-immigrant far-right Vox Spain’s rightwing parties win majority,",
+      "tags": [
+        "election"
+      ],
+      "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+      "chk": "原链可访问 · HEAD 200 · 来源 卫报世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f396a0a134c",
+      "cat": "国际政治",
+      "t": "Court to rule on Sarkozy's appeal with jail possible",
+      "s": "⁠Former French President ​Nicolas Sarkozy faces the prospect of a return to prison on ​Monday, when a Paris appeals court will rule on a prior conviction for cr",
+      "tags": [
+        "president"
+      ],
+      "url": "https://www.france24.com/en/video/20261130-court-to-rule-on-sarkozy-s-appeal-with-jail-possible",
+      "chk": "原链可访问 · HEAD 200 · 来源 法国24 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f348e20c626",
+      "cat": "国际政治",
+      "t": "Spain's conservatives inherit fast-growing economy, vow to fix housing crisis",
+      "s": "Spain's conservative Popular Party, also known as the People's Party, is set to lead the country's new government after winning the most seats in Sunday's snap ",
+      "tags": [
+        "election"
+      ],
+      "url": "https://www.france24.com/en/tv-shows/business/20261130-spain-s-conservatives-inherit-fast-growing-economy-vow-to-fix-housing-crisis",
+      "chk": "原链可访问 · HEAD 200 · 来源 法国24 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f864784f2ed",
+      "cat": "文化",
+      "t": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+      "s": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
+      "tags": [
+        "art"
+      ],
+      "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 BBC世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "fae65d4a797",
+      "cat": "教育",
+      "t": "Burnham to face liaison committee as report says tactical voting could deliver 300-seat progressive majority – UK politics live",
+      "s": "PM has not talked about electoral reform since party conference speech, when he said he would set up commission on PR Young people “won’t be forced” to learn a ",
+      "tags": [
+        "education",
+        "school"
+      ],
+      "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+      "chk": "原链可访问 · HEAD 200 · 来源 卫报世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f5404dfce22",
+      "cat": "国际政治",
+      "t": "Spain: Pedro Sanchez concedes defeat after right-wing coalition wins election",
+      "s": "\"Today is a sad day for our country,\" said outgoing Prime Minister Pedro Sanchez, whose Socialist Party was defeated by the right and the far right in Sunday's ",
+      "tags": [
+        "minister",
+        "election"
+      ],
+      "url": "https://www.france24.com/en/video/20261130-spain-pedro-sanchez-concedes-defeat-after-right-wing-coalition-wins-election",
+      "chk": "原链可访问 · HEAD 200 · 来源 法国24 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "fdb08341daf",
+      "cat": "国际政治",
+      "t": "Live: French ex-president Sarkozy awaits verdict, possible return to prison in Libyan funding case",
+      "s": "A Paris court will rule Monday on former French president Nicolas Sarkozy’s appeal in a case over alleged Libyan financing for his 2007 presidential election ca",
+      "tags": [
+        "president",
+        "election"
+      ],
+      "url": "https://www.france24.com/en/france/20261130-live-french-ex-president-sarkozy-awaits-verdict-possible-return-prison-libyan-funding-case",
+      "chk": "原链可访问 · HEAD 200 · 来源 法国24 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f5c589f9de6",
+      "cat": "教育",
+      "t": "‘There’s a lot of nihilism’: debt-laden Derby students fear for their futures",
+      "s": "Students struggling to pay rent now are also anxious about job prospects – with phenomenon of ‘serial degrees’ on rise It is November and student support servic",
+      "tags": [
+        "university",
+        "student"
+      ],
+      "url": "https://www.theguardian.com/education/2026/nov/30/debt-laden-derby-university-students-fear-for-future",
+      "chk": "原链可访问 · HEAD 200 · 来源 卫报世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f29f643d7bb",
+      "cat": "经济金融",
+      "t": "Vistry shares plunge as housebuilder seeks £500m cash injection",
+      "s": "FTSE 250 firm, which is vital to Labour’s affordable homes programme, blames worsening market for bigger forecast loss ‘It’s in quite a dark place’: why UK hous",
+      "tags": [
+        "market"
+      ],
+      "url": "https://www.theguardian.com/business/2026/nov/30/vistry-shares-housebuilder-cash-injection-ftse-250-loss",
+      "chk": "原链可访问 · HEAD 200 · 来源 卫报世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "fbacb5d5ece",
+      "cat": "国际政治",
+      "t": "What next as Israel coalition talks stall?",
+      "s": "Talks between Israeli caretaker prime minister Benjamin Netanyahu and his rival Gadi Eisenkot ended without an agreement Sunday to bridge their \"profound differ",
+      "tags": [
+        "talks",
+        "minister"
+      ],
+      "url": "https://www.france24.com/en/video/20261130-what-next-as-israel-coalition-talks-stall",
+      "chk": "原链可访问 · HEAD 200 · 来源 法国24 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "fa3f175d785",
+      "cat": "国际政治",
+      "t": "Spain’s Alberto Nunez Feijoo: The ‘moderate’ technocrat willing to do deals with far right",
+      "s": "Spain's conservative leader Alberto Nunez Feijoo vowed to govern \"for all Spaniards\" as he proclaimed victory's in Sunday's snap election. A technocrat from a s",
+      "tags": [
+        "election"
+      ],
+      "url": "https://www.france24.com/en/video/20261130-spain-s-alberto-nunez-feijoo-the-moderate-technocrat-willing-to-do-deals-with-far-right",
+      "chk": "原链可访问 · HEAD 200 · 来源 法国24 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f1d9c03a5ab",
+      "cat": "国际政治",
+      "t": "Coalition talks to begin as Spain's right-wing parties win elections",
+      "s": "Conservative and far-right parties defeated Spain’s long-standing Prime Minister Pedro Sánchez in Sunday's elections whose results reflect a wider European dema",
+      "tags": [
+        "talks",
+        "minister",
+        "election"
+      ],
+      "url": "https://www.france24.com/en/video/20261130-coalition-talks-to-begin-as-spain-s-right-wing-parties-win-elections",
+      "chk": "原链可访问 · HEAD 200 · 来源 法国24 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f5e5b3ced93",
+      "cat": "气候环境",
+      "t": "El Niño drives drought in Amazon as parts of Europe brace for -15C cold snap",
+      "s": "Meanwhile, Australian authorities issue heatwave warning with temperatures as high as 45C forecast The powerful El Niño observed in the tropical Pacific Ocean t",
+      "tags": [
+        "wildfire",
+        "drought"
+      ],
+      "url": "https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap",
+      "chk": "原链可访问 · HEAD 200 · 来源 卫报世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f46b55ef9cb",
+      "cat": "科技",
+      "t": "Did Nvidia's boss threaten national security? Questions Jensen Huang must answer",
+      "s": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "tags": [
+        "AI",
+        "chip"
+      ],
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 BBC世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f1a6d51d285",
+      "cat": "能源",
+      "t": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?",
+      "s": "Israel, with US support, pushes to end UNIFIL's mandate, but officials worry about vacuum in southern Lebanon.",
+      "tags": [
+        "oil"
+      ],
+      "url": "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon?traffic_source=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 半岛电视台 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "fe3f1770c17",
+      "cat": "教育",
+      "t": "Bus carrying students and school staff crashes in Myanmar, killing 24",
+      "s": "Bus veers off a mountain road and plunges into a ravine as students return to Mandalay.",
+      "tags": [
+        "school",
+        "student"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24?traffic_source=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 半岛电视台 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f56e0d5ed3e",
+      "cat": "国际政治",
+      "t": "Spain: Right and far right parties win legislative elections",
+      "s": "The conservative right won Sunday’s legislative elections in Spain and is set to govern with the support of the far right – a first since the end of Francisco F",
+      "tags": [
+        "minister",
+        "election"
+      ],
+      "url": "https://www.france24.com/en/video/20261130-spain-right-and-far-right-parties-win-legislative-elections",
+      "chk": "原链可访问 · HEAD 200 · 来源 法国24 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f82c9b2be82",
+      "cat": "国际政治",
+      "t": "Rodrigo Duterte trial begins over killings during Philippine ‘war on drugs’",
+      "s": "Former leader, 81, faces charges of crimes against humanity at international criminal court Rodrigo Duterte has become the first Asian leader to go on trial at ",
+      "tags": [
+        "president"
+      ],
+      "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+      "chk": "原链可访问 · HEAD 200 · 来源 卫报世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "fee04dd8395",
+      "cat": "国际政治",
+      "t": "國際刑警組織「銀色通緝令」：新機制會否被中國、俄羅斯濫用？",
+      "s": "儘管中方及香港官員強調，即將通過的銀色通緝令能有效針對網絡詐騙等跨國犯罪，但該機制仍引來被濫用的風險和擔憂。",
+      "tags": [
+        "国际政治"
+      ],
+      "url": "https://www.bbc.com/zhongwen/articles/c6074md4x093o/trad?at_medium=RSS&at_campaign=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 BBC中文 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f17e67f1d88",
+      "cat": "国际政治",
+      "t": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
+      "s": "The former president is accused of orchestrating years-long 'war on drugs' that rights groups say killed 30,000 people.",
+      "tags": [
+        "president"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 半岛电视台 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f6169e477bc",
+      "cat": "国际政治",
+      "t": "Kim Jong Un to visit China, says state media",
+      "s": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "tags": [
+        "国际政治"
+      ],
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 BBC世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "fc9b362272d",
+      "cat": "国际政治",
+      "t": "Drug lords are exploiting the Amazon's 'lawless frontiers' for illicit traffic",
+      "s": "PRESS REVIEW – Monday, November 30: We find out how drug lords have transformed Brazil's Amazon rainforest. But first: Spanish and international papers react to",
+      "tags": [
+        "election"
+      ],
+      "url": "https://www.france24.com/en/tv-shows/press-review/20261130-drug-lords-are-exploiting-the-amazon-s-lawless-frontiers-for-illicit-traffic",
+      "chk": "原链可访问 · HEAD 200 · 来源 法国24 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f3796e6743e",
+      "cat": "科技",
+      "t": "Powerful Alaska earthquake prompts brief tsunami warning",
+      "s": "The Bering Sea quake triggered a warning for the Aleutian Islands chain, where several thousand people live.",
+      "tags": [
+        "AI"
+      ],
+      "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 BBC世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f2be3458ed4",
+      "cat": "能源",
+      "t": "台灣「返核」浪潮：核電公投高票通過 ，如何影響2028總統大選？",
+      "s": "有學者向BBC中文表示，這次在地方選舉很少討論核電議題下，公投同意票仍創下歷次「核電公投」新高，反映民眾對重啟核能有高度共識，當中包括部分民進黨支持者。",
+      "tags": [
+        "核能"
+      ],
+      "url": "https://www.bbc.com/zhongwen/articles/c69vw1degvg1o/trad?at_medium=RSS&at_campaign=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 BBC中文 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f0cc6c006a8",
+      "cat": "能源",
+      "t": "Chancellor to write to households advising them to fix energy bill tariffs",
+      "s": "Millions of people face jump in costs when price cap in Great Britain rises by 26% in January Energy bills jump: how to switch providers and is it worth it? Sti",
+      "tags": [
+        "gas",
+        "energy"
+      ],
+      "url": "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain",
+      "chk": "原链可访问 · HEAD 200 · 来源 卫报世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "ffecbc8597a",
+      "cat": "安全防务",
+      "t": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
+      "s": "Pakistan’s military says it is sending troops to support Saudi Arabia as it continues to be attacked by Yemen’s Houthis.",
+      "tags": [
+        "military",
+        "troops"
+      ],
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 半岛电视台 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "fb55e218d5e",
+      "cat": "体育",
+      "t": "How likely are Manchester United to be relegated from the Premier League?",
+      "s": "The Red Devils currently sit at 19th place with eight points from 12 matches after a 4-0 thrashing from Brentford.",
+      "tags": [
+        "league",
+        "match"
+      ],
+      "url": "https://www.aljazeera.com/sports/2026/11/30/how-likely-are-manchester-united-to-be-relegated-premier-league?traffic_source=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 半岛电视台 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f53f5832948",
+      "cat": "国际政治",
+      "t": "Vox populi: PP election victory raises prospect of Spain's first far-right ministers since Franco",
+      "s": "“We are not heading towards a government which is a centre-right government with some support from the far right, but a government that could be ideologically d",
+      "tags": [
+        "minister",
+        "election"
+      ],
+      "url": "https://www.france24.com/en/vox-populi-after-pp-election-win-spain-faces-prospect-of-first-far-right-ministers-since-franco",
+      "chk": "原链可访问 · HEAD 200 · 来源 法国24 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "febd3e2870e",
+      "cat": "国际政治",
+      "t": "西班牙大選變天：右翼聯盟國會過半 終結桑切斯八年執政",
+      "s": "西班牙大選右翼政黨人民黨奪132席，與極右翼Vox合計184席過半，終結首相桑切斯執政八年。投票率逾78%創高。",
+      "tags": [
+        "首相"
+      ],
+      "url": "https://www.bbc.com/zhongwen/articles/cmze76l62ewpo/trad?at_medium=RSS&at_campaign=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 BBC中文 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f42944f281f",
+      "cat": "科技",
+      "t": "What was the Arsenal vs Man City handball controversy in the Premier League?",
+      "s": "Man City demand an apology and answers after VAR rejected their handball appeal during their draw against Arsenal.",
+      "tags": [
+        "AI"
+      ],
+      "url": "https://www.aljazeera.com/sports/2026/11/30/what-was-the-arsenal-vs-man-city-handball-controversy-in-the-premier-league?traffic_source=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 半岛电视台 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "fc2b0a56a5e",
+      "cat": "安全防务",
+      "t": "Record-breaking dos Santos, Russell named World Athletes of the Year",
+      "s": "American Cooper Lutkenhaus and China’s Yan Ziyi received the men's and women's Rising Star awards.",
+      "tags": [
+        "war"
+      ],
+      "url": "https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year?traffic_source=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 半岛电视台 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f02166fbf45",
+      "cat": "科技",
+      "t": "Xi Jinping invites Kim Jong-un to China for state visit",
+      "s": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at",
+      "tags": [
+        "AI"
+      ],
+      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+      "chk": "原链可访问 · HEAD 200 · 来源 卫报世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "feffd7fd430",
+      "cat": "国际政治",
+      "t": "Will Kim Jong Un's visit to China set up Trump meeting?",
+      "s": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
+      "tags": [
+        "国际政治"
+      ],
+      "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 BBC世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f5308dc2878",
+      "cat": "国际政治",
+      "t": "Trump hails Sanchez’s defeat as world reacts to Spain’s shift to the right",
+      "s": "Spain's election results are being watched as PM Sanchez was the last remaining left-wing leader of a major EU country.",
+      "tags": [
+        "election"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/11/30/trump-hails-sanchezs-defeat-as-world-reacts-to-spains-shift-to-the-right?traffic_source=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 半岛电视台 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "fb61d48073c",
+      "cat": "科技",
+      "t": "Spain’s far right is triumphant, but the left is not defeated",
+      "s": "To survive, the socialists should not get too comfortable with the high electoral support they received.",
+      "tags": [
+        "AI"
+      ],
+      "url": "https://www.aljazeera.com/opinions/2026/11/30/spains-far-right-is-triumphant-but-the-left-is-not-defeated?traffic_source=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 半岛电视台 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f5344248700",
+      "cat": "国际政治",
+      "t": "Can Shehbaz Sharif’s Moscow visit help Pakistan balance its competing ties?",
+      "s": "Sharif’s talks with Putin aim to turn warmer political ties into trade, amid US sanctions and Afghan tensions.",
+      "tags": [
+        "talks",
+        "sanctions"
+      ],
+      "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 半岛电视台 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f12f15194f0",
+      "cat": "经济金融",
+      "t": "‘You can see a million stars’: a tiny Tasmanian town’s bid to become one of Australia’s only ‘dark sky’ communities",
+      "s": "Ross, home to just 400 people, is hoping to trade on its biggest asset – the night sky – to attract astrotourists Get our breaking news email , free app or dail",
+      "tags": [
+        "trade"
+      ],
+      "url": "https://www.theguardian.com/business/2026/nov/30/you-can-see-a-million-stars-a-tiny-tasmanian-towns-bid-to-become-one-of-australias-only-dark-sky-communities",
+      "chk": "原链可访问 · HEAD 200 · 来源 卫报世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "fea27197607",
+      "cat": "国际政治",
+      "t": "金正恩將訪華，中方首次定性為「國事訪問」",
+      "s": "國事訪問是指國家元首應他國元首邀請進行的訪問，接待規格最高，一般都會舉行隆重的歡迎儀式，包括奏兩國國歌、檢閱儀仗隊、鳴放21響禮炮等。",
+      "tags": [
+        "国际政治"
+      ],
+      "url": "https://www.bbc.com/zhongwen/articles/cmly741wqgnlo/trad?at_medium=RSS&at_campaign=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 BBC中文 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f696d8ebe14",
+      "cat": "公共卫生",
+      "t": "Duterte victims who run Philippine cafe hope for justice",
+      "s": "Duterte victims who run Philippine cafe hope for justice",
+      "tags": [
+        "WHO"
+      ],
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/duterte-victims-who-run-philippine-cafe-hope-for-justice?traffic_source=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 半岛电视台 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f02261361f3",
+      "cat": "国际政治",
+      "t": "Brazil legend Neymar passes 500 career goals",
+      "s": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
+      "tags": [
+        "国际政治"
+      ],
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 BBC世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "fa19f2c12f3",
+      "cat": "科技",
+      "t": "Train delays and cancellations expected as heavy rain warnings issued across UK",
+      "s": "Disruption expected in parts of England and Scotland, with up to 150mm of rain possible on higher ground Travellers will face train delays and cancellations on ",
+      "tags": [
+        "AI"
+      ],
+      "url": "https://www.theguardian.com/uk-news/2026/nov/30/train-delays-cancellations-heavy-rain-warning-uk-england-scotland-wales",
+      "chk": "原链可访问 · HEAD 200 · 来源 卫报世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f37ce0a1477",
+      "cat": "科技",
+      "t": "How an alleged Gold Coast Schoolies attack by 13 teens on one boy became a political flashpoint",
+      "s": "Queensland boy suffered broken jaw, fractured skull and bleeding on the brain in alleged attack, police say The plight of a 15-year-old boy lying in critical co",
+      "tags": [
+        "AI"
+      ],
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/alleged-schoolies-group-attack-teenage-boy-critical-ntwnfb",
+      "chk": "原链可访问 · HEAD 200 · 来源 卫报世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f0a12b89b4c",
+      "cat": "国际政治",
+      "t": "Flop or fly? How did rugby union's Nations Championship fare in debut year?",
+      "s": "The Nations Championship's first year was marked by a new structure and a fantastic final.",
+      "tags": [
+        "国际政治"
+      ],
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 BBC世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f1b7a908eca",
+      "cat": "文化",
+      "t": "Pakistan’s first astronaut returns to Earth after historic space mission",
+      "s": "Muhammad Zeeshan Ali was the first foreigner on China's space station in landmark moment for Pakistan's space ambitions.",
+      "tags": [
+        "art"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 半岛电视台 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f39c165cf15",
+      "cat": "国际政治",
+      "t": "Spanish general election 2026: full results",
+      "s": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez Elections were held on Sunday for ",
+      "tags": [
+        "minister",
+        "parliament",
+        "election"
+      ],
+      "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+      "chk": "原链可访问 · HEAD 200 · 来源 卫报世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f4c27e144c3",
+      "cat": "科技",
+      "t": "Rugby: France beat South Africa to win inaugural Nations Championship",
+      "s": "France beat South Africa in the Nations Championship final (40-34) in a dramatic encounter on Sunday. Down to 13 men against 14, they scored the winning try in ",
+      "tags": [
+        "AI"
+      ],
+      "url": "https://www.france24.com/en/tv-shows/sports/20261130-rugby-france-beat-south-africa-win-inaugural-nations-championship",
+      "chk": "原链可访问 · HEAD 200 · 来源 法国24 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f1e1825674d",
+      "cat": "经济金融",
+      "t": "Chris Minns urges spending cuts as Labor reckons with Victoria election fallout",
+      "s": "NSW premier says period of high inflation and high interest rates must be ‘as short as possible’, urging federal colleagues to stop obstructing business Get our",
+      "tags": [
+        "rate",
+        "inflation"
+      ],
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/chris-minns-urges-albanese-government-to-cut-spending-amid-victoria-election-fallout",
+      "chk": "原链可访问 · HEAD 200 · 来源 卫报世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "fa76f63ceb2",
+      "cat": "科技",
+      "t": "Musetti guides Italy past Alcaraz’s Spain to fourth straight Davis Cup win",
+      "s": "Musetti won his opening singles before partnering with Vavassori to take down Alcaraz and Granollers.",
+      "tags": [
+        "AI"
+      ],
+      "url": "https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win?traffic_source=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 半岛电视台 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f8ebfb004cd",
+      "cat": "国际政治",
+      "t": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
+      "s": "The president's accusations come as his government faces criticism over handling of economy and massive wildfires.",
+      "tags": [
+        "president"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 半岛电视台 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f059f980356",
+      "cat": "国际政治",
+      "t": "Jess Wilson sworn in as Victoria’s 51st premier after historic election victory",
+      "s": "Liberal leader becomes state’s first popularly elected female premier, with the Nationals’ Danny O’Brien sworn in as deputy Victorian election results: live vot",
+      "tags": [
+        "election"
+      ],
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
+      "chk": "原链可访问 · HEAD 200 · 来源 卫报世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f3c1567b686",
+      "cat": "国际政治",
+      "t": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+      "s": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
+      "tags": [
+        "国际政治"
+      ],
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 BBC世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f9b501197d6",
+      "cat": "科技",
+      "t": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
+      "s": "As accusations and denials swirl, BBC Sport looks at ball-tracking data in the search for clues over what went on during Australia's ball-tampering scandal.",
+      "tags": [
+        "data"
+      ],
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 BBC世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "fa3ea2ee506",
+      "cat": "国际政治",
+      "t": "Bangladesh must not let political violence take over",
+      "s": "As Sheikh Hasina talks of her return, violence is spiking. The Bangladeshi authorities must maintain control.",
+      "tags": [
+        "talks"
+      ],
+      "url": "https://www.aljazeera.com/opinions/2026/11/30/bangladesh-must-not-let-political-violence-take-over?traffic_source=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 半岛电视台 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "faa6873e13d",
+      "cat": "科技",
+      "t": "Spain's far right eyeing role in power for first time in 51 years",
+      "s": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "tags": [
+        "AI"
+      ],
+      "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 BBC世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "f2b0e787c23",
+      "cat": "国际政治",
+      "t": "被美防長赫格塞斯稱為導師的牧師，主張廢除女性投票權",
+      "s": "美國保守派牧師威爾遜主張取消女性投票權，改行「家庭投票」。他獲國防部長赫格塞思稱讚為導師，其觀點雖屬邊緣，卻在保守基督徒中逐漸擴散。",
+      "tags": [
+        "国际政治"
+      ],
+      "url": "https://www.bbc.com/zhongwen/articles/c6m2lvyxgvkeo/trad?at_medium=RSS&at_campaign=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 BBC中文 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "fef610bf757",
+      "cat": "国际政治",
+      "t": "Spain election exposes deep divisions over Sanchez’s legacy",
+      "s": "Al Jazeera’s Virginia Pietromarchi reports from Madrid, where Spaniards reacted to the election results.",
+      "tags": [
+        "election"
+      ],
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spain-election-exposes-deep-divisions-over-sanchezs-legacy?traffic_source=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 半岛电视台 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "ff6a5c019bb",
+      "cat": "国际政治",
+      "t": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+      "s": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
+      "tags": [
+        "国际政治"
+      ],
+      "url": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 BBC世界 · 校验 2026-11-30 11:02"
+    },
+    {
+      "id": "fe454356a80",
+      "cat": "科技",
+      "t": "Running out of road: The rise and fall of Spain’s Pedro Sanchez",
+      "s": "Socialist PM turned repeated setbacks into comebacks throughout his political career - but not this time.",
+      "tags": [
+        "AI"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/11/30/running-out-of-road-the-rise-and-fall-of-spains-pedro-sanchez?traffic_source=rss",
+      "chk": "原链可访问 · HEAD 200 · 来源 半岛电视台 · 校验 2026-11-30 11:02"
+    }
+  ]
+}
