@@ -1,17 +1,13 @@
 # 每行一个信源，格式：名称|RSS地址
 # 以 # 开头的行为注释，脚本会跳过
-# 默认只放媒体官网的公开 RSS；如需增删，直接编辑本文件即可，不用改脚本
+# 全部为媒体官网的中文公开 RSS；脚本会过滤掉非中文标题，确保简报全中文
 
-BBC中文|https://feeds.bbci.co.uk/zhongwen/simp/rss.xml
-BBC世界|https://feeds.bbci.co.uk/news/world/rss.xml
-纽约时报世界|https://rss.nytimes.com/services/xml/rss/nyt/World.xml
-卫报世界|https://www.theguardian.com/world/rss
-半岛电视台|https://www.aljazeera.com/xml/rss/all.xml
-法国24|https://www.france24.com/en/rss
-
-# 以下是第三方聚合镜像，不是媒体官网，默认关闭。需要中文源时可自行启用，来源名会原样标注。
-# 路透中文（镜像）|https://feedx.net/rss/reuters.xml
-# 纽约时报中文（镜像）|https://feedx.net/rss/nytimes.xml
-# FT中文（镜像）|https://feedx.net/rss/ft.xml
-# 澎湃新闻（镜像）|https://feedx.net/rss/thepaper.xml
-# 联合早报（镜像）|https://feedx.net/rss/zaobaotoday.xml
+新华网时政|https://www.xinhuanet.com/politics/news_politics.xml
+人民网国际|http://www.people.com.cn/rss/world.xml
+人民网时政|http://www.people.com.cn/rss/politics.xml
+人民网财经|http://www.people.com.cn/rss/finance.xml
+人民网IT|http://www.people.com.cn/rss/it.xml
+中新网即时|https://www.chinanews.com.cn/rss/scroll-news.xml
+中新网国际|https://www.chinanews.com.cn/rss/world.xml
+中新网财经|https://www.chinanews.com.cn/rss/finance.xml
+中新网社会|https://www.chinanews.com.cn/rss/society.xml
