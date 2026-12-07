@@ -1,6 +1,10 @@
 # -*- coding: utf-8 -*-
 """
-每日资讯 · 通用高质量抓取脚本（v3，2026-12-07）
+每日资讯 · 通用高质量抓取脚本（v4，2026-12-07）
+v4：① 新增中新网文化频道（sources.txt）；② 接入卫星通讯社 HTML 首页为真实第二来源，
+     并由链接路径 /YYYYMMDD/ 提取日期，接上 24 小时时效过滤；③ _meta 新增 sourceHealth
+     记录每个源的抓取/时效通过/入库数量，失效可见；④ 每条新闻带 source 字段，网页端对
+     卫星社条目显式标注来源，便于读者判断立场。
 零依赖：只用 Python 标准库，不需要 pip install。
 产物：news.json（字段与网页「数据源地址」完全对应：id / cat / t / s / tags / url / chk）
 
@@ -58,7 +62,8 @@ KW = {
 # ---------- 高质量评分配置 ----------
 SOURCE_TIER = [
     ('新华网',25), ('新华社',25), ('人民网',25), ('人民日报',25),
-    ('中新网',25), ('中新社',25), ('央视',25), ('中央广电',25)
+    ('中新网',25), ('中新社',25), ('央视',25), ('中央广电',25),
+    ('卫星社',20)  # v4：正规通讯社，略低于中央级媒体，真实第二来源
 ]
 MAJOR_DECISION = ['国务院','中央','中共中央','政治局','常委会','全国人大','两会','印发','发布',
                   '出台','颁布','施行','审议','通过','部署','决定','规划','方案','意见','条例','会议']
@@ -121,6 +126,12 @@ def parse_time(s):
             return d.astimezone(timezone.utc)
         except Exception:
             continue
+    # v4：卫星社从文章链接路径取到的是纯日期，按北京时间当天 00:00 计，接上 24 小时时效过滤
+    try:
+        d = datetime.strptime(s.strip()[:10], '%Y-%m-%d')
+        return d.replace(tzinfo=timezone(timedelta(hours=8))).astimezone(timezone.utc)
+    except Exception:
+        pass
     return None
 
 
@@ -189,6 +200,46 @@ def parse_feed(name, url):
                 summary = strip_tags(child_text(it, 'description'))
                 published = child_text(it, 'pubDate') or child_text(it, 'date')
                 items.append((title, link, summary, published))
+    return items
+
+
+SPUTNIK_NAME = '卫星社'
+SPUTNIK_HOME = 'https://sputniknews.cn/'
+
+
+def parse_sputnik_html(name, url):
+    """【v4】卫星社首页不是 RSS，是 HTML。从 data-title + 邻近文章链接抽取标题/链接/日期。
+    data-title 出现在 cell-main-photo__title 与 share 两处，按链接去重即可。
+    日期从 /YYYYMMDD/ 路径取，转成 YYYY-MM-DD 交给 parse_time 按北京时间零点解析，
+    因此只有当天与昨天的稿能通过 24 小时时效过滤，老专题会自动淘汰。"""
+    items = []
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': UA})
+        html_text = urllib.request.urlopen(req, timeout=TIMEOUT).read().decode('utf-8', 'ignore')
+    except Exception as e:
+        print('抓取失败 %s: %s' % (name, e))
+        return items
+
+    seen = set()
+    for m in re.finditer(r'data-title="([^"]+)"', html_text):
+        title = html.unescape(m.group(1)).strip()
+        if not title or title in seen:
+            continue
+        seg = html_text[max(0, m.start() - 500):m.end() + 200]
+        links = re.findall(r'href="([^"]*/(20\d{6})/\d+\.html)"', seg)
+        if not links:
+            continue
+        href, ymd = links[-1]
+        if href.startswith('http'):
+            link = href
+        else:
+            link = 'https://sputniknews.cn' + (href if href.startswith('/') else '/' + href)
+        try:
+            published = datetime.strptime(ymd, '%Y%m%d').strftime('%Y-%m-%d')
+        except Exception:
+            continue
+        seen.add(title)
+        items.append((title, link, '', published))
     return items
 
 
@@ -384,14 +435,52 @@ def pick_diverse(scored, max_items=MAX_ITEMS, max_per_cat=MAX_PER_CAT):
     return picked, cnt
 
 
+MIN_SECOND_SOURCE = 6   # v4：第二来源保底，避免单一来源通吃
+
+
+def ensure_second_source(picked, deduped, min_n=MIN_SECOND_SOURCE):
+    """v4：卫星社无摘要、时效按日期零点计，绝对分天然低于 RSS 源；
+    若完全按分数排会被单一来源通吃。这里做来源保底：从候选中取分数最高的卫星社条目，
+    替换掉已入库中全局分数最低、且同类不止一条的条目，保持总数不变、类别覆盖不丢。"""
+    have = sum(1 for r in picked if r['name'] == SPUTNIK_NAME)
+    if have >= min_n:
+        return picked
+    chosen = {id(r) for r in picked}
+    cands = [r for r in deduped if r['name'] == SPUTNIK_NAME and id(r) not in chosen]
+    if not cands:
+        return picked
+    need = min(min_n - have, len(cands))
+    # 统计当前各类数量，确保不把某类唯一条目换掉
+    cnt = {}
+    for r in picked:
+        cnt[r['cat']] = cnt.get(r['cat'], 0) + 1
+    drop = []
+    for r in sorted(picked, key=lambda x: x['score']):
+        if len(drop) >= need:
+            break
+        if r['name'] == SPUTNIK_NAME or cnt.get(r['cat'], 0) <= 1:
+            continue
+        drop.append(r)
+        cnt[r['cat']] -= 1
+    for r in drop:
+        picked.remove(r)
+    picked.extend(cands[:need])
+    picked.sort(key=lambda x: -x['score'])
+    return picked
+
+
 def main():
     now = datetime.now(timezone.utc)
     raw = []
     seen = set()
     dropped_no_time = 0
     dropped_old = 0
-    for name, url in read_sources():
-        for title, link, summary, published in parse_feed(name, url):
+    all_sources = read_sources() + [(SPUTNIK_NAME, SPUTNIK_HOME)]  # v4：真实第二来源
+    health = {}
+    for name, url in all_sources:
+        health[name] = {'fetched': 0, 'timeOk': 0, 'linkOk': 0, 'included': 0}
+        parsed = parse_sputnik_html(name, url) if name == SPUTNIK_NAME else parse_feed(name, url)
+        for title, link, summary, published in parsed:
             if not title or not link:
                 continue
             if not re.search(r'[\u4e00-\u9fff]', title):
@@ -400,6 +489,7 @@ def main():
             if key in seen:
                 continue
             seen.add(key)
+            health[name]['fetched'] += 1
             dt = parse_time(published)
             # 【v3 硬过滤】无发布时间或超过 24 小时的一律不入库
             if not dt:
@@ -411,6 +501,7 @@ def main():
             if now - dt > timedelta(hours=MAX_AGE_HOURS):
                 dropped_old += 1
                 continue
+            health[name]['timeOk'] += 1
             raw.append({'name': name, 'title': title, 'link': link,
                         'summary': summary, 'dt': dt, 'published': published})
 
@@ -424,6 +515,7 @@ def main():
             if not ok:
                 continue
             r['chk'] = note + ' · 来源 ' + r['name'] + ' · 校验 ' + datetime.now(timezone(timedelta(hours=8))).strftime('%Y-%m-%d %H:%M')
+            health[r['name']]['linkOk'] += 1
             checked.append(r)
 
     # 预计算 token（去重和多源交叉都要用）
@@ -444,6 +536,7 @@ def main():
     qualified.sort(key=lambda x: -x['score'])
     deduped = dedupe_similar(qualified)
     picked, cat_cnt = pick_diverse(deduped)
+    picked = ensure_second_source(picked, deduped)   # v4：真双源保底
 
     out = []
     for r in picked:
@@ -455,8 +548,10 @@ def main():
             's': r['summary'][:160] if r['summary'] else r['title'],
             'tags': tags_of(r['title'] + ' ' + r['summary'], r['cat']),
             'url': r['link'],
+            'src': r['name'],   # v4：网页端据此显式标注来源（卫星社必标）
             'chk': r['chk']
         })
+        health[r['name']]['included'] += 1
 
     scores = [r['score'] for r in picked]
     bj_tz = timezone(timedelta(hours=8))
@@ -464,7 +559,8 @@ def main():
         '_meta': {
             'generatedAt': datetime.now(bj_tz).strftime('%Y-%m-%d %H:%M:%S'),
             'timezone': 'Asia/Shanghai',
-            'sources': [n for n, _ in read_sources()],
+            'sources': [n for n, _ in all_sources],
+            'sourceHealth': health,   # v4：每源抓取/时效通过/原链通过/入库数量，失效可见
             'fetched': len(raw),
             'droppedNoTime': dropped_no_time,
             'droppedOld': dropped_old,
@@ -475,7 +571,7 @@ def main():
             'scoreMax': max(scores) if scores else 0,
             'scoreMin': min(scores) if scores else 0,
             'categories': len(cat_cnt),
-            'filter': '通用高质量 v3：来源25+多源交叉25+重大性25+完整15+时效10；仅近24小时且必须有发布时间；2-gram+稀有专名去重；会议宣传稿剔除；每类最多6条',
+            'filter': '通用高质量 v4：来源25+多源交叉25+重大性25+完整15+时效10；仅近24小时且必须有发布时间；2-gram+稀有专名去重；会议宣传稿剔除；每类最多6条；卫星社 HTML 首页源已接入并标注来源',
             'note': '原链不可访问的条目已剔除；标题与摘要原文照录，未改写。'
         },
         'news': out
