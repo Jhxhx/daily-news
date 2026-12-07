@@ -1,6 +1,9 @@
 # 每行一个信源，格式：名称|RSS地址
 # 以 # 开头的行为注释，脚本会跳过
 # 全部为媒体官网的中文公开 RSS；脚本会过滤掉非中文标题，确保简报全中文
+# v3 说明：脚本只收录近 24 小时且带发布时间的条目。
+# 新华网/人民网的 RSS 是无时间字段或 2021-2025 年存档，会被自动丢弃，保留仅为兼容；
+# 真正提供当日新闻的是下面 7 个中新网源（pubDate 为当天实时）。
 
 新华网时政|https://www.xinhuanet.com/politics/news_politics.xml
 人民网国际|http://www.people.com.cn/rss/world.xml
@@ -11,3 +14,6 @@
 中新网国际|https://www.chinanews.com.cn/rss/world.xml
 中新网财经|https://www.chinanews.com.cn/rss/finance.xml
 中新网社会|https://www.chinanews.com.cn/rss/society.xml
+中新网教育|https://www.chinanews.com.cn/rss/edu.xml
+中新网体育|https://www.chinanews.com.cn/rss/sports.xml
+中新网健康|https://www.chinanews.com.cn/rss/health.xml
