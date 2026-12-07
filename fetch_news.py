@@ -423,7 +423,7 @@ def main():
             ok, note = fu.result()
             if not ok:
                 continue
-            r['chk'] = note + ' · 来源 ' + r['name'] + ' · 校验 ' + datetime.now().strftime('%Y-%m-%d %H:%M')
+            r['chk'] = note + ' · 来源 ' + r['name'] + ' · 校验 ' + datetime.now(timezone(timedelta(hours=8))).strftime('%Y-%m-%d %H:%M')
             checked.append(r)
 
     # 预计算 token（去重和多源交叉都要用）
@@ -459,9 +459,10 @@ def main():
         })
 
     scores = [r['score'] for r in picked]
+    bj_tz = timezone(timedelta(hours=8))
     payload = {
         '_meta': {
-            'generatedAt': datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
+            'generatedAt': datetime.now(bj_tz).strftime('%Y-%m-%d %H:%M:%S'),
             'timezone': 'Asia/Shanghai',
             'sources': [n for n, _ in read_sources()],
             'fetched': len(raw),
